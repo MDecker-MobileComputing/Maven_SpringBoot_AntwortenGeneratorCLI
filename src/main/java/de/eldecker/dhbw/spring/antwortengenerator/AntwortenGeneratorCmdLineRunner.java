@@ -68,7 +68,7 @@ public class AntwortenGeneratorCmdLineRunner implements CommandLineRunner {
 			}
 			catch ( AntwortenException ex ) {
 				
-				System.out.println( "Fehler: " +ex.getMessage() );
+				System.out.println( "Fehler: " + ex.getMessage() );
 			}			
 		}		
 	}

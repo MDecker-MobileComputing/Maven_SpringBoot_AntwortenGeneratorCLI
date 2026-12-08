@@ -79,7 +79,6 @@ public class KIChatService {
     	
     	_chatClient = geminiChatClientBuilder.build();
 
-
     	final String anzGesamtStr = ANZAHL_ANTWORTEN_GESAMT  + "";
     	final String anzFalschStr = ANZAHL_FALSCHE_ANTWORTEN + "";
     	

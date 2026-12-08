@@ -4,8 +4,8 @@ import java.util.List;
 
 
 /**
- * Record für eine richtige und mehrere falsche Antworten, die von der KI zurückgeliefert
- * wurde.
+ * Record für eine richtige und mehrere falsche Antworten, die von 
+ * der KI zurückgeliefert wurde.
  * 
  * @param correct Richtige Antwort
  * 
