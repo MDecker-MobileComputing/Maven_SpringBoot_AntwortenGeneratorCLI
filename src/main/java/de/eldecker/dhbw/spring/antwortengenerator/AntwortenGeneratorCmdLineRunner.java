@@ -35,10 +35,10 @@ public class AntwortenGeneratorCmdLineRunner implements CommandLineRunner {
 	
     
     /**
-     * Diese Methode wird ausgeführt sobald sich die Spring-Boot-Anwendung
+     * Diese Methode wird ausgeführt, sobald sich die Spring-Boot-Anwendung
      * initialisiert hat.
      * 
-     * @param args wird nicht ausgewertet
+     * @param args Wird nicht ausgewertet
      */
 	@Override
 	public void run( String... args ) throws Exception {
