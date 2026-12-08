@@ -3,8 +3,6 @@ package de.eldecker.dhbw.spring.antwortengenerator.engine;
 import java.util.List;
 
 import org.springframework.ai.chat.client.ChatClient;
-import org.springframework.ai.google.genai.GoogleGenAiChatOptions;
-import org.springframework.ai.google.genai.GoogleGenAiChatOptions.Builder;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -24,21 +22,13 @@ public class KIChatService {
 	/** Gesamtanzahl der Antworten, die für einen Request von KI zurückgegeben werden soll. */ 
 	private final int ANZAHL_ANTWORTEN_GESAMT = ANZAHL_FALSCHE_ANTWORTEN + 1; 
 	
-	/** 
-	 * Option-Builder-Objekt, um in Datei {@code application.properties} gesetzte Gemini-Parameter
-	 * (Modell-Name und Temperatur) zu überschreiben. 
-	 */
-	@SuppressWarnings("unused")
-	private static final Builder BUILDER_CUSTOM_OPTIONS = 
-							GoogleGenAiChatOptions.builder()
-							                      .model( "gemini-3.1-pro-preview" )
-							                      .temperature( 0.9 ); // "Kreativitätsfaktor"
+
     /** 
      * Vorlage für Prompt.
      * Die Anzahlwerte werden im Konstruktor ersetzt, die Frage am Ende wird für jeden
      * Aufruf individuell ersetzt.  
      */
-    private String _promptTemplate  = 
+    private String _promptTemplate = 
        """ 
 		Du bist ein Generator für Single-Choice-Antwortoptionen.
 		
