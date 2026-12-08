@@ -8,8 +8,8 @@ angebundene KI (LLM) richtige und falsche Antwortoptionen erzeugen lässt.
 
 <br>
 
-Vor Ausführung muss in der Datei [apikey.properties](src/main/resources/apikey.properties)
-ein gütliger API-Key für Gemini eingetragen werden.
+Vor Ausführung der Anwendung muss ein gültiger API-Key für [OpenRouter.ai](https://openrouter.ai/) in der
+Umgebungsvariable `OPENROUTER_API_KEY` gesetzt werden.
 
 <br>
 
