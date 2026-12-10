@@ -64,10 +64,11 @@ public class KIChatService {
      * Konstruktor: Zentrales API-Objekt erzeugen und in Prompt-Template
      * Zahlenwerte ersetzen.  
      */
+    
     @Autowired
-    public KIChatService( ChatClient.Builder geminiChatClientBuilder ) {
+    public KIChatService( ChatClient.Builder chatClientBuilder ) {
     	
-    	_chatClient = geminiChatClientBuilder.build();
+    	_chatClient = chatClientBuilder.build();
 
     	final String anzGesamtStr = ANZAHL_ANTWORTEN_GESAMT  + "";
     	final String anzFalschStr = ANZAHL_FALSCHE_ANTWORTEN + "";
